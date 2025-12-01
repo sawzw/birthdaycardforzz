@@ -1,0 +1,5 @@
+{
+  "name": "Birthday Magic Generator",
+  "description": "Upload a photo and instantly generate a personalized, AI-crafted birthday card with a custom message and festive art.",
+  "requestFramePermissions": []
+}
